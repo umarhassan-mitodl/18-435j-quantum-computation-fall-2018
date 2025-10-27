@@ -1,8 +1,6 @@
 ---
 content_type: page
 course_id: 18-435j-quantum-computation-fall-2018
-hide_download: true
-hide_download_original: null
 layout: course_home
 menu:
   18-435j-quantum-computation-fall-2018:
